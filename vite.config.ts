@@ -4,7 +4,7 @@ import path from 'path';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/smileybones.github.io/', // 👈 This line fixes GitHub Pages blank screen
+  base: '/', // served at the root of the custom domain bubbamisehproductions.com
   resolve: {
     extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
     alias: {
